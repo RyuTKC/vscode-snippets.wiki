@@ -1,1 +1,5 @@
-Welcome to the vscode-snippets wiki!
+```plantuml
+@startuml
+Bob -> Alice : hello
+@enduml
+```
